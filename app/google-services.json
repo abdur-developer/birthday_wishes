@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "750819584311",
+    "firebase_url": "https://birthday-wishes-c47a9-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "birthday-wishes-c47a9",
+    "storage_bucket": "birthday-wishes-c47a9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750819584311:android:c6494225508e4771d312b2",
+        "android_client_info": {
+          "package_name": "com.tufancoder.bangladectionary"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBU_x9TkkBqAJN-praP6TPowyCv7fCiunw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750819584311:android:bc76390624903a25d312b2",
+        "android_client_info": {
+          "package_name": "com.tufancoder.birthday_wishes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBU_x9TkkBqAJN-praP6TPowyCv7fCiunw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

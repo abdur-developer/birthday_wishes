@@ -1,0 +1,1 @@
+-keep class com.tufancoder.birthday_wishes.others.** { *; }

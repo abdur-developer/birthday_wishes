@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    tools:context=".activity.MainActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                android:background="@color/primary">
+
+                <TextView
+                    android:id="@+id/tv"
+                    style="@style/title"
+                    android:text="@string/app_name" />
+<!--
+                <ImageView
+                    android:id="@+id/ic_sync"
+                    style="@style/menu_icon"
+                    android:layout_marginEnd="20dp"
+                    android:layout_toStartOf="@+id/ic_setting"
+                    android:onClick="syncDb"
+                    android:src="@drawable/ic_sync" />-->
+
+                <ImageView
+                    android:id="@+id/ic_setting"
+                    style="@style/menu_icon"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginEnd="10dp"
+                    android:onClick="GoSetting"
+                    android:src="@drawable/ic_setting" />
+
+                <ImageView
+                    android:id="@+id/ic_premium"
+                    style="@style/menu_icon"
+                    android:layout_marginEnd="10dp"
+                    android:layout_toStartOf="@id/ic_setting"
+                    android:src="@drawable/ic_premium"
+                    android:visibility="gone" />
+
+            </RelativeLayout>
+
+            <TextView
+                style="@style/english"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:padding="5dp"
+                android:text="Caption of the day"
+                android:textColor="@color/gray"
+                android:textSize="15sp" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="10dp"
+                android:elevation="10dp"
+                app:cardCornerRadius="10dp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@color/white"
+                    android:padding="10dp">
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/card"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_alignParentTop="true"
+                        app:cardCornerRadius="10dp">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bg">
+
+                            <TextView
+                                android:id="@+id/quote"
+                                style="@style/english"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_toStartOf="@id/icon"
+                                android:fontFamily="@font/font_style"
+                                android:gravity="center"
+                                android:padding="10dp"
+                                android:text="ijsodvho svohfdo osdvdf sdvh sdhv shv sdvhf svhd sdvfhv svhh svhnfoh "
+                                android:textColor="@color/white"
+                                android:textSize="20sp" />
+
+                            <ImageView
+                                android:id="@+id/icon"
+                                style="@style/menu_icon"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentEnd="true"
+                                android:layout_centerVertical="true"
+                                android:src="@drawable/ic_quote"
+                                app:tint="@color/background" />
+                        </RelativeLayout>
+                    </androidx.cardview.widget.CardView>
+
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/card"
+                        android:layout_marginTop="10dp">
+
+                        <ImageView
+                            android:id="@+id/Copy"
+                            style="@style/menu_icon"
+                            android:layout_width="30dp"
+                            android:layout_alignParentStart="true"
+                            android:layout_marginStart="10dp"
+                            android:padding="1dp"
+                            android:src="@drawable/ic_copy"
+                            app:tint="@color/gray" />
+
+                        <TextView
+                            android:id="@+id/ShareText"
+                            style="@style/english"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="10dp"
+                            android:text="Send on Whatsapp"
+                            android:textAllCaps="true"
+                            android:textColor="@color/gray" />
+                    </RelativeLayout>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginVertical="5dp"
+                android:elevation="10dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="10dp">
+
+                <include layout="@layout/native_lay" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="20dp"
+                android:onClick="GoType"
+                app:cardBackgroundColor="@color/primary"
+                app:cardCornerRadius="5dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/english"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:text="All Caption"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <ImageView
+                        style="@style/menu_icon"
+                        android:layout_width="25dp"
+                        android:layout_marginStart="20dp"
+                        android:src="@drawable/ic_quote" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:onClick="GoTranslation"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="5dp">
+
+                <LinearLayout
+                    android:id="@+id/tr"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingVertical="3dp">
+
+                    <TextView
+                        style="@style/english"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:text="Translate"
+                        android:textColor="@color/primary"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <ImageView
+                        style="@style/menu_icon"
+                        android:layout_width="25dp"
+                        android:layout_marginStart="20dp"
+                        android:src="@drawable/ic_translate"
+                        app:tint="@color/primary" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true">
+
+        <include layout="@layout/banner_ads" />
+    </LinearLayout>
+
+</RelativeLayout>

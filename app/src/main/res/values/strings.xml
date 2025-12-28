@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Birthday Wishes</string>
+    <string name="setting">Setting</string>
+    <string name="translation">Translation</string>
+    <string name="offline_translation">Offline translation</string>
+    <string name="categories">Categories</string>
+    <string name="remove_ads">Remove Ads</string>
+    <string name="terms_and_conditions">Terms And Conditions</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="share">Share</string>
+    <string name="rate_us">Rate us</string>
+    <string name="send_email_to_our_support">\t\tsend email to our support</string>
+    <string name="customer_support">Customer Support</string>
+    <string name="style">Style</string>
+    <string name="font_size">Font Size : </string>
+
+    <!--Test Ads ID-->
+    <string name="admob_APP_ID">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_INTERSTITIAL_UNIT_ID">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="admob_BANNER_UNIT_ID">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="admob_OPEN_APP_UNIT_ID">ca-app-pub-3940256099942544/9257395921</string>
+    <string name="admob_NATIVE_UNIT_ID">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="update_massage">This app recommends that you update to the latest version. You can keep using this app while downloading the update.</string>
+
+    <!--  Real Ads ID  -->
+    <!--<string name="admob_APP_ID"></string>
+    <string name="admob_INTERSTITIAL_UNIT_ID"></string>
+    <string name="admob_BANNER_UNIT_ID"></string>
+    <string name="admob_OPEN_APP_UNIT_ID"></string>
+    <string name="admob_NATIVE_UNIT_ID"></string>-->
+
+
+</resources>

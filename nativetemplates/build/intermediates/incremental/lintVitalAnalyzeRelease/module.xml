@@ -1,0 +1,20 @@
+<lint-module
+    format="1"
+    dir="F:\App Project\Birthday Wishes\nativetemplates"
+    name=":nativetemplates"
+    type="LIBRARY"
+    maven="Birthday Wishes:nativetemplates:unspecified"
+    agpVersion="8.7.1"
+    buildFolder="build"
+    resourcePrefix="gnt_"
+    bootClassPath="F:\Program file\Android sdk\platforms\android-34\android.jar;F:\Program file\Android sdk\build-tools\34.0.0\core-lambda-stubs.jar"
+    javaSourceLevel="1.8"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

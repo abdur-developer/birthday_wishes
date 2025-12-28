@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    tools:context=".activity.SettingActivity">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/primary">
+
+        <TextView
+            android:id="@+id/tv"
+            style="@style/title"
+            android:layout_toEndOf="@id/ic_back"
+            android:text="@string/setting" />
+
+        <ImageView
+            android:id="@+id/ic_back"
+            style="@style/menu_icon"
+            android:layout_marginStart="10dp"
+            android:contentDescription="@string/app_name"
+            android:onClick="GoBack"
+            android:src="@drawable/ic_back" />
+
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            style="@style/setting_tv"
+            android:text="@string/remove_ads"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:onClick="customerSupport"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/setting_tv"
+                android:paddingBottom="-10dp"
+                android:text="@string/customer_support" />
+
+            <TextView
+                style="@style/english"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:paddingHorizontal="10dp"
+                android:paddingTop="-5dp"
+                android:text="@string/send_email_to_our_support"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <TextView
+            style="@style/setting_tv"
+            android:onClick="rateUs"
+            android:text="@string/rate_us" />
+
+        <TextView
+            style="@style/setting_tv"
+            android:onClick="share"
+            android:text="@string/share" />
+
+        <TextView
+            style="@style/setting_tv"
+            android:onClick="privacyPolicy"
+            android:text="@string/privacy_policy" />
+
+        <!--<TextView
+            style="@style/setting_tv"
+            android:onClick="tAndC"
+            android:text="@string/terms_and_conditions" />-->
+
+    </LinearLayout>
+</LinearLayout>

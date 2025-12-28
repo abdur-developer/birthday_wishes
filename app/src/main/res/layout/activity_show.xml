@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    tools:context=".activity.ShowActivity">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/primary">
+
+        <TextView
+            android:id="@+id/tv"
+            style="@style/title"
+            android:layout_toEndOf="@id/ic_back" />
+
+        <ImageView
+            android:id="@+id/ic_back"
+            style="@style/menu_icon"
+            android:layout_marginStart="10dp"
+            android:onClick="GoBack"
+            android:src="@drawable/ic_back" />
+
+    </RelativeLayout>
+
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="@color/white" />
+
+</LinearLayout>

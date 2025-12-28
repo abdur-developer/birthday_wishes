@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".activity.TypeActivity">
+
+    <RelativeLayout
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:layout_alignParentTop="true"
+        android:background="@color/primary">
+
+        <TextView
+            android:id="@+id/tv"
+            style="@style/title"
+            android:layout_toEndOf="@id/ic_back"
+            android:text="@string/categories" />
+
+        <ImageView
+            android:id="@+id/ic_back"
+            style="@style/menu_icon"
+            android:layout_marginStart="10dp"
+            android:onClick="GoBack"
+            android:src="@drawable/ic_back" />
+
+        <ImageView
+            android:id="@+id/ic_favorite"
+            style="@style/menu_icon"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="10dp"
+            android:onClick="GoFavorite"
+            android:src="@drawable/favorite" />
+    </RelativeLayout>
+
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_above="@id/lay_ads"
+        android:layout_below="@id/toolbar"
+        android:divider="@color/white" />
+
+    <LinearLayout
+        android:id="@+id/lay_ads"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true">
+
+        <include layout="@layout/banner_ads" />
+    </LinearLayout>
+</RelativeLayout>
